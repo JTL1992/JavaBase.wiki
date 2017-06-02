@@ -18,9 +18,9 @@
 > * Crear class Example
 
 ### Feature01
-#### *autor: *
+#### *autor:*
 
-#### *Java data type: int, float, String, array, boolean, *
+#### *Java data type: int, float, String, array, boolean*
 
 > ##### commit01-Inicio (Tiempo Estimado: 1h / Real: 1h 10 min) 
 
