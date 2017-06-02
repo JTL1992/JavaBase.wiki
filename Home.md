@@ -2,7 +2,7 @@
 
 #### [Feature00-Example](https://github.com/JTL1992/JavaBase/wiki/Features/)
 
-#### [[Feature01-DataType|Features]])
+#### [[Feature01-DataType|[Features](#feature10-test)]] 
 
 #### Feature02-Operation
 
