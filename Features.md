@@ -10,9 +10,9 @@
 
 #### *This is an example description*
 
-> ##### commit01-Inicio (Tiempo Estimado: 1h / Real: 1h 10 min) 
-> * Crear un Readme
-> * Crear un .gitignore
+> ##### commit01-Inicio (Tiempo Estimado: 5 min / Real: 10 min) 
+> * Crear Readme
+> * Crear .gitignore
 
 > ##### commit02-Crear-Example
 > * Crear class Example
