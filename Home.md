@@ -3,7 +3,7 @@
 ## Requisitos:
 
 * Integrar tu cuenta de github en IntelliJ. > Preferences > Version Control > Github
-* 
+* Clonar el proyecto > CVS > checkout from Version Control > github > url: https://github.com/JTL1992/JavaBase.git
 
 #### [Feature00-Example](https://github.com/JTL1992/JavaBase/wiki/Features/#feature00)
 
