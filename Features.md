@@ -22,12 +22,12 @@
 
 #### *Java data type: int, float, String, array, boolean*
 
-> ##### commit01-Inicio (Tiempo Estimado: 1h / Real: 1h 10 min) 
+> ##### commit01-int-float (Tiempo Estimado: / Real: ) 
 
-> ##### commit02-Crear-Example
+> ##### commit02-String (Tiempo Estimado: / Real: )
 
-### Feature02
-#### *autor: *
+> ##### commit03-array (Tiempo Estimado: / Real: ) 
 
-#### *This is an example description*
+> ##### commit04-boolean (Tiempo Estimado: / Real: )
+
 
