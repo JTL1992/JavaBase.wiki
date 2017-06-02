@@ -14,7 +14,7 @@
 > * Crear Readme
 > * Crear .gitignore
 
-> ##### commit02-Crear-Example
+> ##### commit02-Crear-Example (Tiempo Estimado: 5min / Real: 5 min)
 > * Crear class Example
 
 ### Feature01
