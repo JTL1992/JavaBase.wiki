@@ -1,9 +1,8 @@
 # Java Base Tareas
 
-#### [Feature00-Example](https://github.com/JTL1992/JavaBase/wiki/Features/#Feature00)
+#### [Feature00-Example](https://github.com/JTL1992/JavaBase/wiki/Features/#feature00)
 
-#### [Feature01-DataType](https://github.com/JTL1992/JavaBase/wiki/Features/#Feature02)
-
+#### [Feature01-DataType](https://github.com/JTL1992/JavaBase/wiki/Features#feature02)
 
 #### Feature02-Operation
 
