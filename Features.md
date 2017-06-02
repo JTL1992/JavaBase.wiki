@@ -18,25 +18,16 @@
 > * Crear class Example
 
 ### Feature01
-#### *autor: Ali*
+#### *autor: *
 
-#### *This is an example description*
+#### *Java data type: int, float, String, array, boolean, *
 
 > ##### commit01-Inicio (Tiempo Estimado: 1h / Real: 1h 10 min) 
-> * Crear un Readme
-> * Crear un paquete vacío Example
 
 > ##### commit02-Crear-Example
-> * Crear class Example
 
 ### Feature02
-#### *autor: Ali*
+#### *autor: *
 
 #### *This is an example description*
 
-> ##### commit01-Inicio (Tiempo Estimado: 1h / Real: 1h 10 min) 
-> * Crear un Readme
-> * Crear un paquete vacío Example
-
-> ##### commit02-Crear-Example
-> * Crear class Example
