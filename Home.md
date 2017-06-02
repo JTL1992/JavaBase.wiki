@@ -1,5 +1,10 @@
 # Java Base Tareas
 
+## Requisitos:
+
+* Integrar tu cuenta de github en IntelliJ. > Preferences > Version Control > Github
+* 
+
 #### [Feature00-Example](https://github.com/JTL1992/JavaBase/wiki/Features/#feature00)
 
 #### [Feature01-DataType](https://github.com/JTL1992/JavaBase/wiki/Features#feature02)
